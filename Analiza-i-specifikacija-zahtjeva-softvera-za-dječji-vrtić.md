@@ -190,17 +190,23 @@ _Svaka odgojiteljica će se prijavljivati u aplikaciju s vlastitim korisničkim 
 | **Izvor**            | Ravnateljica vrtića |
 | **Zaduženi**         | Lana |
 <p align="center">
-<img src="https://github.com/user-attachments/assets/6cc4def1-6e26-472a-aae6-18f94be9067b" alt="FZ-2" width="800"/>
+<img src="https://github.com/user-attachments/assets/02c77711-8d18-468f-8c11-82fa1c14aa71" alt="FZ-2" width="800"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/de663cf0-6c54-4820-b274-11c16acefceb" alt="FZ-2-2" width="400"/>
+<img src="https://github.com/user-attachments/assets/1f2f6a87-c378-4666-80f2-4ff71368835c" alt="FZ-2-2" width="400"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/6ac625bf-c7c7-4f86-8b63-6417c8f2f23d" alt="FZ-2-3" width="400"/>
+<img src="https://github.com/user-attachments/assets/28c1400e-41c2-4b76-9ccb-7d426eb083da" alt="FZ-2-3" width="400"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/14b93cbe-f2cc-4384-a6ad-3ac1cc892046" alt="FZ-2-4" width="400"/>
+<img src="https://github.com/user-attachments/assets/cdc20427-99f3-4b97-8a67-08414acbe840" alt="FZ-2-4" width="400"/>
 </p> 
+
+
+
+
+
+
 
 
 
