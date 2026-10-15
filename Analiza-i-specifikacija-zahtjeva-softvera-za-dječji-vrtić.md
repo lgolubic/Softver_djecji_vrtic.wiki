@@ -172,7 +172,7 @@ _Svaka odgojiteljica će se prijavljivati u aplikaciju s vlastitim korisničkim 
 | **Zaduženi**         | Kaja |
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/89d57dfd-16c7-4f59-ab2d-7adb4528fd10" alt="FZ-1" width="300"/>
+<img src="https://github.com/user-attachments/assets/02047a09-d155-41f0-9b30-d3dea7750ef7" />" alt="FZ-1" width="300"/>
 </p> 
 
 
