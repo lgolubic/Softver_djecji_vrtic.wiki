@@ -223,14 +223,17 @@ _Svaka odgojiteljica će se prijavljivati u aplikaciju s vlastitim korisničkim 
 | **Zaduženi**         | Vili |
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/71c61ce9-d0f9-46fe-9706-208c82122133" alt="FZ-3" width="550"/>
+<img src="https://github.com/user-attachments/assets/153effd1-5a5f-4749-a999-828ba8bb8f5d" alt="FZ-3" width="550"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/fab58680-d783-4ee4-9254-46147542d693" alt="FZ-3-2" width="400"/>
+<img src="https://github.com/user-attachments/assets/d40fa441-02ba-4ba6-8d50-0ef65322b389" alt="FZ-3-2" width="400"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/5a1e95ba-b941-48f2-95f8-c4e9699f7185" alt="FZ-3-3" width="400"/>
+<img src="https://github.com/user-attachments/assets/12877128-0bc7-465f-a9a3-5fbd17c99631" alt="FZ-3-3" width="400"/>
 </p> 
+
+
+
 
 
 ### F04: Evidencija dolazaka djece
@@ -245,11 +248,12 @@ _Svaka odgojiteljica će se prijavljivati u aplikaciju s vlastitim korisničkim 
 | **Izvor**            | Odgojiteljice vrtića |
 | **Zaduženi**         | Kaja |
 <p align="center">
-<img src="https://github.com/user-attachments/assets/47fbbc08-a9fd-45c8-9056-386b57f65f40" alt="FZ-4" width="800"/>
+<img src="https://github.com/user-attachments/assets/b54a04ca-14fd-4885-a1e7-2c678950ad67" alt="FZ-4" width="800"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/5c3bb06e-cbd6-428a-bf7a-b91abd71f79a" alt="FZ-4-1" width="400"/>
+<img src="https://github.com/user-attachments/assets/b775704a-ed01-4efa-aa8f-28a7fc8dbba9" alt="FZ-4-1" width="400"/>
 </p> 
+
 
 
 
@@ -267,11 +271,13 @@ _Svaka odgojiteljica će se prijavljivati u aplikaciju s vlastitim korisničkim 
 | **Izvor**            | Ravnateljica vrtića |
 | **Zaduženi**         | Lana |
 <p align="center">
-<img src="https://github.com/user-attachments/assets/a0eb862b-3eca-483d-aec3-dc5bf15a45c6" alt="FZ-5" width="550"/>
+<img src="https://github.com/user-attachments/assets/a9a57bbf-21f3-4ee0-9231-948779f07daa" alt="FZ-5" width="550"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/9f2faf17-fac8-4480-8389-57263e5e1b74" alt="FZ-5-2" width="900"/>
+<img src="https://github.com/user-attachments/assets/2017da7f-5135-4df1-9c5b-ec59dcdc46f3" alt="FZ-5-2" width="900"/>
 </p> 
+
+
 
 
 
@@ -289,19 +295,22 @@ _Svaka odgojiteljica će se prijavljivati u aplikaciju s vlastitim korisničkim 
 | **Zaduženi**         | Vili |
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/60be8392-619d-40b8-916f-77a00ce84376" alt="FZ-6" width="550"/>
+<img src="https://github.com/user-attachments/assets/5ff88729-973e-4fc2-8ae1-fb043548f592" alt="FZ-6" width="550"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/ba53ee1c-bf6d-435f-ac6f-e1b726d245ec" alt="FZ-6-2" width="400"/>
+<img src="https://github.com/user-attachments/assets/c2e8f70d-6a40-499c-97e5-d01e6f66a6c6" alt="FZ-6-2" width="400"/>
 </p> 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/e850cc0b-79a8-4c16-a52b-c643f8728e12" alt="FZ-6-3" width="400"/>
+<img src="https://github.com/user-attachments/assets/e28526ac-15fa-4cfe-8da2-40e10d692a13" alt="FZ-6-3" width="400"/>
 </p> 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/d0e005a0-336e-4b87-bd72-12eaccaffff0" alt="FZ-6-4" width="550"/>
+<img src="https://github.com/user-attachments/assets/f115fbeb-eb2b-402f-991b-900d54b7349b" alt="FZ-6-4" width="550"/>
 </p> 
+
+
+
 
 ### F07: Bilješke o napretku djece
 
@@ -316,14 +325,18 @@ _Svaka odgojiteljica će se prijavljivati u aplikaciju s vlastitim korisničkim 
 | **Zaduženi**         | Vili |
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/cc8ea619-d196-4324-bf3b-980bff025ea1" alt="FZ-7" width="550"/>
+<img src="https://github.com/user-attachments/assets/a681bdd2-295d-489a-afee-018eeb7e37e0" alt="FZ-7" width="550"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/46197b8a-3d4c-45f3-ac9a-11a7e3f44965" alt="FZ-7" width="550"/>
+<img src="https://github.com/user-attachments/assets/be73607b-8bd9-47a9-a008-c232b35a04ca" alt="FZ-7" width="550"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/6a5afb72-740e-4b4c-bb2c-a2496eae6260" alt="FZ-7-3" width="550"/>
+<img src="https://github.com/user-attachments/assets/9149918e-b734-45f6-8bf5-978085ad452a" alt="FZ-7-3" width="550"/>
 </p> 
+
+
+
+
 
 
 ### F08: Planiranje aktivnosti
@@ -339,14 +352,23 @@ _Svaka odgojiteljica će se prijavljivati u aplikaciju s vlastitim korisničkim 
 | **Zaduženi**         | Lana |
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/e31e136f-2755-4f8c-bf30-dbda2590b159" alt="FZ-8-1" width="1000"/>
+<img src="https://github.com/user-attachments/assets/f72ab1dc-21e4-4a12-9f3f-6375ec67cf58" alt="FZ-8-1" width="1000"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/a48d2374-e431-405e-ae5a-cf1dc280db2d" alt="FZ-8" width="550"/>
+<img src="https://github.com/user-attachments/assets/d0d41ca3-4676-451c-8c35-ba66bdd5f627" alt="FZ-8" width="550"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/4a0b72b5-e690-42ff-a61b-a07338b9dd5d" alt="FZ-8-2" width="550"/>
+<img src="https://github.com/user-attachments/assets/322cc9e0-dd23-49d9-ab4b-bdb5f5be62a6" alt="FZ-8-2" width="550"/>
 </p> 
+
+
+
+
+
+
+
+
+
 
 ### F09: Slanje obavijesti roditeljima
 
@@ -361,11 +383,13 @@ _Svaka odgojiteljica će se prijavljivati u aplikaciju s vlastitim korisničkim 
 | **Zaduženi**         | Kaja |
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/8893c25a-1d1c-468a-b20e-4754892060bf" alt="FZ-9" width="650"/>
+<img src="https://github.com/user-attachments/assets/12f2e1d7-3923-486e-ad20-f8ff91470200" alt="FZ-9" width="650"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/4cd00c3b-7876-48b6-947b-593a47482a38" alt="FZ-9-1" width="650"/>
+<img src="https://github.com/user-attachments/assets/0f5d8dad-609a-4f00-be95-cff194177d77" alt="FZ-9-1" width="650"/>
 </p> 
+
+
 
 
 
@@ -382,16 +406,19 @@ _Svaka odgojiteljica će se prijavljivati u aplikaciju s vlastitim korisničkim 
 | **Zaduženi**         | Vili |
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/c9b891ca-a8bd-4593-880a-eab0934b4241" alt="FZ-10" width="400"/>
+<img src="https://github.com/user-attachments/assets/54393090-a8d8-45fb-bb54-c152f2760721" alt="FZ-10" width="400"/>
 </p> 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/a2ff0c82-2ed1-40e6-b9d2-136754a66d57" alt="FZ-10-2" width="400"/>
+<img src="https://github.com/user-attachments/assets/2e781642-ca4c-4ca9-81e9-af17f8aa60ff" alt="FZ-10-2" width="400"/>
 </p> 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/8ba9c874-25e2-4794-ab5c-e200e67f1f3f" alt="FZ-10" width="400"/>
+<img src="https://github.com/user-attachments/assets/1d1b74fd-09a9-4a65-a357-25872fe9ee61" alt="FZ-10" width="400"/>
 </p> 
+
+
+
 
 ### 3.1. Dinamika realizacije zahtjeva
 
@@ -447,45 +474,51 @@ U završnoj fazi razvoja bit će implementiran zahtjev s prioritetom 4:
 ## 5. SKICE ZASLONA
 ### 5.1. Skica zaslona za prijavu u sustav 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/89d57dfd-16c7-4f59-ab2d-7adb4528fd10" alt="FZ-1" width="300"/>
+<img src="https://github.com/user-attachments/assets/6d397043-1cc1-485a-99db-7afea60bebbe" alt="FZ-1" width="300"/>
 </p> 
+
+
+
 
 ### 5.2. Skice zaslona za prikaz upisane djece u vrtić
 <p align="center">
-<img src="https://github.com/user-attachments/assets/6cc4def1-6e26-472a-aae6-18f94be9067b" alt="FZ-2" width="800"/>
+<img src="https://github.com/user-attachments/assets/9c27c842-6f9b-41d1-bdc3-9079f10d38e9" alt="FZ-2" width="800"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/de663cf0-6c54-4820-b274-11c16acefceb" alt="FZ-2-2" width="400"/>
+<img src="https://github.com/user-attachments/assets/d50635a7-9215-4d13-aac1-1c41610b9c6e" alt="FZ-2-2" width="400"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/6ac625bf-c7c7-4f86-8b63-6417c8f2f23d" alt="FZ-2-3" width="400"/>
+<img src="https://github.com/user-attachments/assets/09e3ac93-b9e9-4dfc-afa9-c11a02472b02" alt="FZ-2-3" width="400"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/14b93cbe-f2cc-4384-a6ad-3ac1cc892046" alt="FZ-2-4" width="400"/>
+<img src="https://github.com/user-attachments/assets/8403e4b0-6775-4bd6-b349-0c9c9d4e33d4" alt="FZ-2-4" width="400"/>
 </p> 
+
+
 
 
 ### 5.3. Skice zaslona za prikaz osnovnih dječjih skupina
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/71c61ce9-d0f9-46fe-9706-208c82122133" alt="FZ-3" width="550"/>
+<img src="https://github.com/user-attachments/assets/5c9bb86e-9cd3-41bc-8ddb-708fb0be8c11" alt="FZ-3" width="550"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/fab58680-d783-4ee4-9254-46147542d693" alt="FZ-3-2" width="400"/>
+<img src="https://github.com/user-attachments/assets/2e8aed3d-ce17-4b58-9730-95e88c6a6e8a" alt="FZ-3-2" width="400"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/5a1e95ba-b941-48f2-95f8-c4e9699f7185" alt="FZ-3-3" width="400"/>
+<img src="https://github.com/user-attachments/assets/ac5941d1-4e3d-4a0b-9de4-9ffe27d34f0c" alt="FZ-3-3" width="400"/>
 </p> 
+
 
 
 
 
 ### 5.4. Skice zaslona za prikaz evidencije dolazaka djece
 <p align="center">
-<img src="https://github.com/user-attachments/assets/47fbbc08-a9fd-45c8-9056-386b57f65f40" alt="FZ-4" width="800"/>
+<img src="https://github.com/user-attachments/assets/20b810d8-947c-48a1-9af8-b0fbaf59ed30" alt="FZ-4" width="800"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/5c3bb06e-cbd6-428a-bf7a-b91abd71f79a" alt="FZ-4-1" width="400"/>
+<img src="https://github.com/user-attachments/assets/2c9c7f01-728a-43ab-bfa1-62380dec1f6d" alt="FZ-4-1" width="400"/>
 </p> 
 
 
@@ -493,64 +526,64 @@ U završnoj fazi razvoja bit će implementiran zahtjev s prioritetom 4:
 
 ### 5.5. Skice zaslona za prikaz generiranja računa
 <p align="center">
-<img src="https://github.com/user-attachments/assets/a0eb862b-3eca-483d-aec3-dc5bf15a45c6" alt="FZ-5" width="550"/>
+<img src="https://github.com/user-attachments/assets/d2fee3a8-16be-44d0-8702-7cbfd2d67e8f" alt="FZ-5" width="550"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/9f2faf17-fac8-4480-8389-57263e5e1b74" alt="FZ-5-2" width="900"/>
+<img src="https://github.com/user-attachments/assets/5dce3c74-df5f-4633-82cb-bb0e87363f2f" alt="FZ-5-2" width="900"/>
 </p> 
+
 
 
 ### 5.6. Skice zaslona za prikaz podataka o zaposlenicima
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/60be8392-619d-40b8-916f-77a00ce84376" alt="FZ-6" width="550"/>
+<img src="https://github.com/user-attachments/assets/6948b7d3-d7c9-4209-a7bc-9514b9802a08" alt="FZ-6" width="550"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/ba53ee1c-bf6d-435f-ac6f-e1b726d245ec" alt="FZ-6-2" width="400"/>
-</p> 
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/e850cc0b-79a8-4c16-a52b-c643f8728e12" alt="FZ-6-3" width="400"/>
+<img src="https://github.com/user-attachments/assets/7c1022d9-a146-41d3-8885-b90717b59451" alt="FZ-6-2" width="400"/>
 </p> 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/d0e005a0-336e-4b87-bd72-12eaccaffff0" alt="FZ-6-4" width="550"/>
+<img src="https://github.com/user-attachments/assets/1509a2a0-f291-46d4-9591-d4101911611a" alt="FZ-6-3" width="400"/>
+</p> 
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/bcd7b0b6-3651-4644-b79c-018b7d7d3bbb" alt="FZ-6-4" width="550"/>
 </p> 
 
 
 ### 5.7. Skice zaslona za prikaz bilješki o napretku djece
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/cc8ea619-d196-4324-bf3b-980bff025ea1" alt="FZ-7" width="550"/>
+<img src="https://github.com/user-attachments/assets/e4bfdb1d-35e0-425a-b194-78f9329acd11" alt="FZ-7" width="550"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/46197b8a-3d4c-45f3-ac9a-11a7e3f44965" alt="FZ-7" width="550"/>
+<img src="https://github.com/user-attachments/assets/41b02853-6602-4219-8ef6-911cc4d974ce" alt="FZ-7" width="550"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/6a5afb72-740e-4b4c-bb2c-a2496eae6260" alt="FZ-7-3" width="550"/>
+<img src="https://github.com/user-attachments/assets/c600d761-1ffc-45c7-9a87-e95cd8ae1192" alt="FZ-7-3" width="550"/>
 </p> 
 
 
 
 ### 5.8. Skice zaslona za prikaz planiranih aktivnosti
 <p align="center">
-<img src="https://github.com/user-attachments/assets/e31e136f-2755-4f8c-bf30-dbda2590b159" alt="FZ-8-1" width="1000"/>
+<img src="https://github.com/user-attachments/assets/650b3df5-4161-4abf-a2e6-2a32f3ee8f9c" alt="FZ-8-1" width="1000"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/a48d2374-e431-405e-ae5a-cf1dc280db2d" alt="FZ-8" width="550"/>
+<img src="https://github.com/user-attachments/assets/42799080-1ffb-442b-b35f-fea68f26467e" alt="FZ-8" width="550"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/4a0b72b5-e690-42ff-a61b-a07338b9dd5d" alt="FZ-8-2" width="550"/>
+<img src="https://github.com/user-attachments/assets/a64641a3-f635-472f-9c3f-bb942497e03a" alt="FZ-8-2" width="550"/>
 </p> 
-
 
 
 ### 5.9. Skice zaslona za prikaz slanja obavijesti roditeljima
 <p align="center">
-<img src="https://github.com/user-attachments/assets/8893c25a-1d1c-468a-b20e-4754892060bf" alt="FZ-9" width="650"/>
+<img src="https://github.com/user-attachments/assets/bdc89a11-b93c-4c2a-8d82-c376f95ba07f" alt="FZ-9" width="650"/>
 </p> 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/4cd00c3b-7876-48b6-947b-593a47482a38" alt="FZ-9-1" width="650"/>
+<img src="https://github.com/user-attachments/assets/f9af816a-35a1-4ead-aee5-bc12a0eb9a47" alt="FZ-9-1" width="650"/>
 </p> 
 
 
@@ -558,18 +591,16 @@ U završnoj fazi razvoja bit će implementiran zahtjev s prioritetom 4:
 ### 6.0. Skice zaslona za prikaz statističkih podataka
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/c9b891ca-a8bd-4593-880a-eab0934b4241" alt="FZ-10" width="400"/>
+<img src="https://github.com/user-attachments/assets/78815e57-e96a-4a45-b7cd-203bf0323f3f" alt="FZ-10" width="400"/>
 </p> 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/a2ff0c82-2ed1-40e6-b9d2-136754a66d57" alt="FZ-10-2" width="400"/>
+<img src="https://github.com/user-attachments/assets/46421bae-2e13-4d39-803f-13850558909b" alt="FZ-10-2" width="400"/>
 </p> 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/8ba9c874-25e2-4794-ab5c-e200e67f1f3f" alt="FZ-10" width="400"/>
+<img src="https://github.com/user-attachments/assets/c041f230-7bc1-4a07-8f39-007669914b96" alt="FZ-10" width="400"/>
 </p> 
-
-
 
 
 
