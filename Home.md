@@ -1,6 +1,6 @@
-[Gantogram](https://github.com/user-attachments/assets/7f7fda7d-860b-4c63-8091-c385f661afcc)
+[Gantogram]("https://github.com/user-attachments/assets/b71efdce-42c9-4d6a-9a01-498c0908d842")
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/7f7fda7d-860b-4c63-8091-c385f661afcc" target="_blank">
-    <img src="https://github.com/user-attachments/assets/7f7fda7d-860b-4c63-8091-c385f661afcc" alt="gant" width="2200"/>
+  <a href="https://github.com/user-attachments/assets/b71efdce-42c9-4d6a-9a01-498c0908d842" target="_blank">
+    <img src="https://github.com/user-attachments/assets/b71efdce-42c9-4d6a-9a01-498c0908d842" alt="gant" width="2200"/>
   </a>
 </p>
